@@ -187,7 +187,10 @@
               <h2>Research Findings One</h2>
               <p class="chapter-lead" data-zh="意图引导：通过结构化引导，帮助用户逐步明确创作意图" data-en="Intent guidance: use structured prompts to help creators clarify their intent over time">意图引导：通过结构化引导，帮助用户逐步明确创作意图</p>
               <div class="research-evidence finding-evidence">
-                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="小云雀剧本工作台" loading="lazy" decoding="async" /></figure>
+                <figure class="product-screen">
+                  <div class="case-workspace"><img class="product-capture" src="./assets/dialog-agent-project/research/tapnow-story-directions.webp" width="1280" height="698" alt="TapNow 在对话中给出多种科幻短片创作方向，邀请用户选择" loading="lazy" decoding="async" /></div>
+                  <figcaption><span data-zh="TapNow · 候选创作方向" data-en="TapNow · Candidate story directions">TapNow · 候选创作方向</span> · <a href="https://www.varoo.cn/tools/tapnow-ai.html" data-zh="公开实测截图" data-en="Public product walkthrough">公开实测截图</a></figcaption>
+                </figure>
                 <div class="finding-notes">
                   <article><h3>🔎 <span data-zh="对比分析" data-en="Comparison">对比分析</span></h3><p data-zh="对模糊的创作意图，AI 产品通过结构化选项将开放式表达转化为具体的创作决策，降低用户的认知与表达成本。其中，Claude 倾向于在生成前补齐关键信息，而 TapNow 则基于阶段性创作成果，引导用户逐步明确创作方向。" data-en="Structured options turn an open-ended idea into concrete choices. Claude gathers essential information before generating, while TapNow uses intermediate outputs to help users clarify their direction as they work.">对模糊的创作意图，AI 产品通过结构化选项将开放式表达转化为具体的创作决策，降低用户的认知与表达成本。其中，Claude 倾向于在生成前补齐关键信息，而 TapNow 则基于阶段性创作成果，引导用户逐步明确创作方向。</p></article>
                   <article><h3>🔔 <span data-zh="设计启发" data-en="Design implication">设计启发</span></h3><p><span data-zh="结合小云雀低门槛的产品定位，保留" data-en="Keep the ">结合小云雀低门槛的产品定位，保留</span><strong data-zh="一句话发起创作的体验" data-en="one-sentence starting point">一句话发起创作的体验</strong><span data-zh="，将非必要的意图澄清融入具体创作场景，通过" data-en=". Clarify optional details at the relevant writing moments and ">，将非必要的意图澄清融入具体创作场景，通过</span><strong data-zh="选项化引导" data-en="offer choices">选项化引导</strong><span data-zh="帮助用户逐步完善创作想法。" data-en=" that help users develop their ideas.">帮助用户逐步完善创作想法。</span></p></article>
@@ -199,7 +202,10 @@
               <h2>Research Findings Two</h2>
               <p class="chapter-lead" data-zh="内容协作：建立对话与创作内容之间的上下文关联" data-en="Content collaboration: connect conversations to the relevant creative material">内容协作：建立对话与创作内容之间的上下文关联</p>
               <div class="research-evidence finding-evidence">
-                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="小云雀剧本工作台" loading="lazy" decoding="async" /></figure>
+                <figure class="product-screen">
+                  <div class="case-workspace"><img class="product-capture" src="./assets/dialog-agent-project/research/claude-inline-comment.webp" width="2048" height="1137" alt="Claude Docs 在高亮的剧本句子旁显示与原文关联的评论" loading="lazy" decoding="async" /></div>
+                  <figcaption><span data-zh="Claude Docs · 正文评论" data-en="Claude Docs · Inline comment">Claude Docs · 正文评论</span></figcaption>
+                </figure>
                 <div class="finding-notes">
                   <article><h3>🔎 <span data-zh="对比分析" data-en="Comparison">对比分析</span></h3><p data-zh="面对持续性的内容创作任务，TapNow 与 Claude 均采用对话与独立创作空间相结合的方式，将沟通过程与创作成果分离。同时，Claude 通过正文评论建立讨论与具体内容之间的关联，降低用户描述和定位创作对象的成本。" data-en="TapNow and Claude pair a conversation with a dedicated workspace. Claude also links discussions to specific passages through inline comments, making the material easier to describe and locate.">面对持续性的内容创作任务，TapNow 与 Claude 均采用对话与独立创作空间相结合的方式，将沟通过程与创作成果分离。同时，Claude 通过正文评论建立讨论与具体内容之间的关联，降低用户描述和定位创作对象的成本。</p></article>
                   <article><h3>🔔 <span data-zh="设计启发" data-en="Design implication">设计启发</span></h3><p data-zh="在保留原有结构化剧本工作流的基础上，引入独立的 AI 对话协作空间，并建立对话与剧本正文之间的上下文关联，支持用户围绕具体人物、场景及剧情持续展开创作。" data-en="Add a dedicated AI conversation space to the structured script workflow and link it to the script so creators can continue working on particular characters, scenes and plot points.">在保留原有结构化剧本工作流的基础上，引入独立的 AI 对话协作空间，并建立对话与剧本正文之间的上下文关联，支持用户围绕具体人物、场景及剧情持续展开创作。</p></article>
@@ -211,7 +217,10 @@
               <h2>Research Findings Three</h2>
               <p class="chapter-lead" data-zh="迭代控制：通过分层反馈，让 AI 的修改行为可感知、可判断、可控制" data-en="Iteration control: layer feedback so creators can see, assess and control AI edits">迭代控制：通过分层反馈，让 AI 的修改行为可感知、可判断、可控制</p>
               <div class="research-evidence finding-evidence">
-                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="小云雀剧本工作台" loading="lazy" decoding="async" /></figure>
+                <figure class="product-screen">
+                  <div class="case-workspace"><img class="product-capture" src="./assets/dialog-agent-project/research/cursor-script-diff.webp" width="1628" height="1090" alt="Cursor 对话总结剧本修改，Changes 面板以红绿高亮展示差异" loading="lazy" decoding="async" /></div>
+                  <figcaption><span data-zh="Cursor · 剧本修改差异" data-en="Cursor · Script diff">Cursor · 剧本修改差异</span></figcaption>
+                </figure>
                 <div class="finding-notes">
                   <article><h3>🔎 <span data-zh="对比分析" data-en="Comparison">对比分析</span></h3><p data-zh="在内容迭代过程中，Claude 通过修改摘要反馈整体调整方向，而 Cursor 进一步通过关联内容分析与差异对比，帮助用户理解修改范围及具体变化。相比单纯的结果输出，分层反馈能够降低用户重复阅读与检查内容的成本。" data-en="Claude summarizes the overall direction of changes. Cursor also shows related content and a diff, helping users identify what changed and limiting the amount they need to reread.">在内容迭代过程中，Claude 通过修改摘要反馈整体调整方向，而 Cursor 进一步通过关联内容分析与差异对比，帮助用户理解修改范围及具体变化。相比单纯的结果输出，分层反馈能够降低用户重复阅读与检查内容的成本。</p></article>
                   <article><h3>🔔 <span data-zh="设计启发" data-en="Design implication">设计启发</span></h3><p data-zh="结合剧本内容具有较强上下文关联的特点，建立覆盖修改范围、过程状态与结果差异的反馈机制，并根据修改影响程度提供灵活的结果控制能力，在保障迭代效率的同时保留用户的创作决策权。" data-en="Show the scope, progress and final differences of script edits. Give creators ways to review and control changes according to their impact.">结合剧本内容具有较强上下文关联的特点，建立覆盖修改范围、过程状态与结果差异的反馈机制，并根据修改影响程度提供灵活的结果控制能力，在保障迭代效率的同时保留用户的创作决策权。</p></article>
