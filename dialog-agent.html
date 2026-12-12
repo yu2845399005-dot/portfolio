@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="Pippit AI 短剧对话 Agent — 产品体验设计案例" />
     <title>Pippit AI 短剧对话 Agent — Yucean Design</title>
     <link rel="stylesheet" href="./page-transition.css?v=20261028-2" />
@@ -11,9 +11,10 @@
     <script src="./page-transition.js?v=20261111-short-home" defer></script>
     <link rel="stylesheet" href="./dialog-agent.css?v=20261024-1" />
     <link rel="stylesheet" href="./dialog-agent-native.css?v=20261024-hd-fix2" />
+    <link rel="stylesheet" href="./dialog-agent-research.css?v=20261212" />
     <link rel="stylesheet" href="./image-viewer.css?v=20261028-zoom-controls-2" />
     <script src="./dialog-agent-content.js?v=20261029-webp-1" defer></script>
-    <script src="./dialog-agent.js?v=20261024-hd-fix2" defer></script>
+    <script src="./dialog-agent.js?v=20261212" defer></script>
     <script src="./image-viewer.js?v=20261024-click-close" defer></script>
   </head>
   <body>
@@ -38,97 +39,205 @@
       </section>
 
       <div class="project-body">
-        <aside class="progress-rail" aria-label="项目阅读进度">
-          <div class="rail-bars">
-            <button class="active" type="button" data-target="project-intro" aria-label="项目简介"></button>
-            <button type="button" data-target="background" aria-label="Background"></button>
-            <button type="button" data-target="what-is-lark" aria-label="什么是小云雀"></button>
-            <button type="button" data-target="product-shift" aria-label="产品方向"></button>
-            <button type="button" data-target="adoption" aria-label="采用率"></button>
-            <button type="button" data-target="research" aria-label="用户调研"></button>
-            <button type="button" data-target="roles" aria-label="用户角色"></button>
-            <button type="button" data-target="thinking" aria-label="Design Thinking"></button>
-            <button type="button" data-target="solution" aria-label="Solution"></button>
-            <button type="button" data-target="exploration" aria-label="灵感探索"></button>
-            <button type="button" data-target="understanding" aria-label="意图理解"></button>
-            <button type="button" data-target="confirmation" aria-label="渐进式确认"></button>
-            <button type="button" data-target="editing" aria-label="编辑体验"></button>
-            <button type="button" data-target="loading" aria-label="加载体验"></button>
-            <button type="button" data-target="history" aria-label="历史记录"></button>
-            <button type="button" data-target="result" aria-label="Result"></button>
-          </div>
-        </aside>
-
         <div class="project-content">
-          <section class="project-intro" id="project-intro" data-progress>
-            <div class="intro-story">
-              <div>
-                <img class="intro-brand" src="./assets/dialog-agent-project/retina/dialog-agent-brand.png" width="179" height="56" alt="小云雀" />
-                <h2 data-zh="Pippit AI 短剧对话Agent" data-en="Pippit AI Drama Dialogue Agent">Pippit AI 短剧对话Agent</h2>
-                <div class="project-tags"><span data-zh="体验升级" data-en="UX Upgrade">体验升级</span><span data-zh="Agent设计" data-en="Agent Design">Agent设计</span><span>AI Coding</span></div>
+          <div class="case-research" id="background">
+            <section class="case-chapter" id="project-intro" data-node-id="770:65793">
+              <h2>Product Introduction</h2>
+              <p class="chapter-lead"><span data-zh="小云雀AI是字节跳动旗下视频创作工具，旨在帮助用户用一句话打造" data-en="Little Lark AI is ByteDance’s video creation tool. It helps users turn a single sentence into ">小云雀AI是字节跳动旗下视频创作工具，旨在帮助用户用一句话打造</span><strong class="case-highlight" data-zh="爆款视频" data-en="a hit video">爆款视频</strong><span data-zh="。" data-en=".">。</span><span class="case-muted" data-zh="从创意输入到短剧成片，小云雀通过 AI 串联剧本创作、资产生成与分集视频制作，降低短剧创作门槛。" data-en=" From the initial idea to the finished short drama, AI connects scriptwriting, asset generation and episode production to make creation more accessible.">从创意输入到短剧成片，小云雀通过 AI 串联剧本创作、资产生成与分集视频制作，降低短剧创作门槛。</span><strong class="case-muted" data-zh="本次体验升级设计的核心聚焦于剧本创作阶段。" data-en=" This redesign focuses on scriptwriting.">本次体验升级设计的核心聚焦于剧本创作阶段。</strong></p>
+              <div class="creation-gallery" id="what-is-lark" data-node-id="770:65798">
+                <figure>
+                  <div class="creation-visual story-visual" aria-hidden="true">
+                    <div class="story-sheet">
+                      <div class="story-toolbar"><strong><img src="./assets/dialog-agent-project/research/document.svg" alt="" width="10" height="10" />剧本正文</strong><span>改旁白剧本 <img src="./assets/dialog-agent-project/research/narration.svg" alt="" width="9" height="9" /></span><span><img src="./assets/dialog-agent-project/research/toolbar.svg" alt="" width="9" height="9" /></span></div>
+                      <h3><img src="./assets/dialog-agent-project/research/episode-open.svg" width="9" height="9" alt="" />2．声震耳欲聋的嘶吼</h3>
+                      <p>场次：2-1 时间：日 环境：内 地点：网吧大厅 出场人物：林峰、苏晓、陈子墨</p>
+                      <p>△ 网吧内光线明亮了许多。林峰正坐在一台电脑前，手指如弹钢琴般飞速敲击，屏幕上代码瀑布般流下。 苏晓（端着水）：林峰，你昨天……怎么突然那么厉害了？医生说你心跳过速，要注意休息。 林峰（接水）：有些事，你不懂。这水太烫了。</p>
+                      <p class="case-highlight">△ 苏晓一愣，林峰竟然能精准感知水温？</p>
+                      <p>△ 此时，一辆豪华跑车停在门口。陈子墨戴着墨镜，搂着一个妖艳女子走进来，身后跟着保镖。 陈子墨（摘下墨镜）：晓晓，昨晚不是说好陪我去派对吗？怎么还在这种破地方打工？ 苏晓（尴尬）：子墨，我还要上班……而且林峰身体不舒服，我得照顾他。 陈子墨（瞥了一眼林峰）：就为了这个废物？晓晓，别天真了，他这种底层垃圾，一辈子也就是个网管。跟我走，那张黑卡随你刷。</p>
+                      <p>△ 林峰停止敲键盘，缓缓转过椅子。 林峰（冷笑）：陈大少爷，靠家里养着，滋味如何？ 陈子墨（怒）：你说什么？给他点颜色看看！</p>
+                      <p>△ 保镖上前要抓林峰领子。</p>
+                      <p>△ 【字幕：网吧音响系统/全网广播】</p>
+                    </div>
+                  </div>
+                  <figcaption>
+                    <strong data-zh="01 剧本创作" data-en="01 Scriptwriting">01 剧本创作</strong>
+                    <span data-zh="帮助用户从创意转化为故事" data-en="Turn an idea into a story">帮助用户从创意转化为故事</span>
+                    <span class="scope-label"><img src="./assets/dialog-agent-project/research/focus.svg" alt="" width="16" height="16" /><span data-zh="本次设计范围" data-en="Redesign scope">本次设计范围</span></span>
+                  </figcaption>
+                </figure>
+                <figure>
+                  <div class="creation-visual asset-visual">
+                    <img src="./assets/dialog-agent-project/research/assets-grid.webp" width="1086" height="1448" alt="角色资产：男主角" loading="lazy" decoding="async" />
+                    <img src="./assets/dialog-agent-project/research/asset-preview.webp" width="1086" height="1448" alt="角色资产：女主角" loading="lazy" decoding="async" />
+                    <img src="./assets/dialog-agent-project/research/asset-character.webp" width="1672" height="941" alt="场景资产：网吧" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption><strong data-zh="02 资产生成" data-en="02 Asset generation">02 资产生成</strong><span data-zh="根据剧本生成角色与场景" data-en="Generate characters and settings from the script">根据剧本生成角色与场景</span></figcaption>
+                </figure>
+                <figure>
+                  <div class="creation-visual episode-visual">
+                    <img class="episode-cover" src="./assets/dialog-agent-project/research/episode-action.webp" width="941" height="1672" alt="短剧分集画面" loading="lazy" decoding="async" />
+                    <img src="./assets/dialog-agent-project/research/episode-profiles.webp" width="1672" height="941" alt="" loading="lazy" decoding="async" />
+                    <img src="./assets/dialog-agent-project/research/episode-character.webp" width="1672" height="941" alt="" loading="lazy" decoding="async" />
+                    <img src="./assets/dialog-agent-project/research/episode-shot.webp" width="1672" height="941" alt="" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption><strong data-zh="03 分集视频" data-en="03 Episode videos">03 分集视频</strong><span data-zh="帮助用户完成短剧创作" data-en="Help creators finish their short drama">帮助用户完成短剧创作</span></figcaption>
+                </figure>
               </div>
-              <div><div class="lavender-rule"></div><p data-zh="从一句话灵感到可控剧本，让 AI 在生成前理解用户真正想要什么。我的角色：基于既有需求完成页面实现；参与剧本对话链路的体验诊断与交互优化。部分优化已同步线上，其余为基于真实场景的个人体验延展" data-en="From a one-line idea to a controllable script, this project helps AI understand what creators truly want before generation. My role covered page implementation, experience diagnosis and interaction improvements across the dialogue workflow.">从一句话灵感到可控剧本，让 AI 在生成前理解用户真正想要什么。我的角色：基于既有需求完成页面实现；参与剧本对话链路的体验诊断与交互优化。部分优化已同步线上，其余为基于真实场景的个人体验延展</p></div>
-            </div>
-            <dl class="project-facts">
-              <div><dt data-zh="项目时长" data-en="Duration">项目时长</dt><dd>2026.07 — 2026.08</dd></div>
-              <div><dt data-zh="项目角色" data-en="Role">项目角色</dt><dd data-zh="产品体验设计" data-en="Product Experience Design">产品体验设计</dd></div>
-              <div><dt data-zh="项目技能" data-en="Skills">项目技能</dt><dd>AI Agent<br />UX Design<br />AI Coding Prototype</dd></div>
-            </dl>
-          </section>
+            </section>
 
-          <section class="case-section background-section" id="background" data-progress>
-            <h2>Background</h2>
-            <div class="case-stack gap-140">
-              <article class="case-block" id="what-is-lark" data-progress>
-                <header class="block-heading"><h3 data-zh="什么是小云雀" data-en="What is Little Lark?">什么是小云雀</h3><p data-zh="小云雀是一款对话式 AI 短剧创作工具，通过引导共创与可控编辑，帮助创作者将故事灵感逐步转化为完整短剧" data-en="Little Lark is a conversational AI short-drama creation tool that turns ideas into complete dramas through guided co-creation and controllable editing.">小云雀是一款对话式 AI 短剧创作工具，通过引导共创与可控编辑，帮助创作者将故事灵感逐步转化为完整短剧</p></header>
-                <div class="product-gallery gap-36">
-                  <figure><img data-full-src="./assets/dialog-agent-project/hd/background-script-original.png" srcset="./assets/image-previews/0a58527628da-960.webp 960w, ./assets/image-previews/0a58527628da-2656.webp 2656w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 278px), 1162px" decoding="async" loading="lazy" src="./assets/image-previews/0a58527628da-2656.webp" width="2892" height="1800" alt="生成剧本界面" /><figcaption><strong data-zh="生成剧本" data-en="Generate Script">生成剧本</strong><span data-zh="剧本正文与分集大纲" data-en="Script body and episode outline">剧本正文与分集大纲</span></figcaption></figure>
-                  <figure><img data-full-src="./assets/dialog-agent-project/hd/background-assets-original.png" srcset="./assets/image-previews/b422ec7a95cd-960.webp 960w, ./assets/image-previews/b422ec7a95cd-2656.webp 2656w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 278px), 1162px" decoding="async" loading="lazy" src="./assets/image-previews/b422ec7a95cd-2656.webp" width="2880" height="1800" alt="资产库界面" /><figcaption><strong data-zh="资产库" data-en="Asset Library">资产库</strong><span data-zh="资产管理与自由画布" data-en="Asset management and free canvas">资产管理与自由画布</span></figcaption></figure>
-                  <figure><img data-full-src="./assets/dialog-agent-project/hd/background-video-original.png" srcset="./assets/image-previews/f90b7ffb230b-960.webp 960w, ./assets/image-previews/f90b7ffb230b-2656.webp 2656w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 278px), 1162px" decoding="async" loading="lazy" src="./assets/image-previews/f90b7ffb230b-2656.webp" width="2848" height="1788" alt="分集视频界面" /><figcaption><strong data-zh="分集视频" data-en="Episode Video">分集视频</strong><span data-zh="分集产出与精细化编辑" data-en="Episode output and detailed editing">分集产出与精细化编辑</span></figcaption></figure>
+            <section class="case-chapter" id="adoption" data-node-id="770:65902">
+              <h2>Project Background</h2>
+              <p class="chapter-lead case-muted"><span data-zh="剧本作为短剧创作的内容基础，决定了后续人物、场景与视频的生成方向。然而，" data-en="The script sets the direction for the characters, settings and videos that follow. ">剧本作为短剧创作的内容基础，决定了后续人物、场景与视频的生成方向。然而，</span><strong data-zh="产品团队发现，用户在剧本采纳环节的转化表现并不理想，其中 AI 生成剧本的采纳率仅约为 12%。" data-en="The product team found that users adopted only about 12% of AI-generated scripts. ">产品团队发现，用户在剧本采纳环节的转化表现并不理想，其中 AI 生成剧本的采纳率仅约为 12%。</strong><span data-zh="除了基础模型能力的建设，也希望设计侧同步探索体验上的优化机会。" data-en="Alongside improvements to the underlying model, the team wanted to explore how design could improve the experience.">除了基础模型能力的建设，也希望设计侧同步探索体验上的优化机会。</span></p>
+              <dl class="adoption-stats">
+                <div><dt data-zh="AI 生成剧本采纳率" data-en="AI-generated script adoption">AI 生成剧本采纳率</dt><dd>12%</dd></div>
+                <div><dt data-zh="上传剧本采纳率" data-en="Uploaded script adoption">上传剧本采纳率</dt><dd>52%</dd></div>
+              </dl>
+              <div class="research-evidence" data-node-id="770:65914">
+                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="剧本工作台底部的剧本资产拆解入口" loading="lazy" decoding="async" /></figure>
+                <article class="research-card metric-card">
+                  <header><p>Metric Definition</p><h3 data-zh="什么是剧本采纳" data-en="What counts as script adoption?">什么是剧本采纳</h3></header>
+                  <div><span class="metric-action"><img src="./assets/dialog-agent-project/research/credit.svg" width="14" height="14" alt="" />25 <span data-zh="剧本资产拆解" data-en="Break down script assets">剧本资产拆解</span></span><p class="case-muted metric-explanation" data-zh="剧本生成完成时，用户点击「剧本资产拆解」进入资产生成，即表示采纳该剧本。" data-en="Once a script is ready, selecting “Break down script assets” starts asset generation and counts as adopting the script.">剧本生成完成时，用户点击「剧本资产拆解」进入资产生成，即表示采纳该剧本。</p></div>
+                  <p class="case-highlight" data-zh="* 关键业务转化行为" data-en="* Key conversion event">* 关键业务转化行为</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="case-chapter" id="diagnosis" data-node-id="770:65942">
+              <h2>Problem Definition</h2>
+              <p class="chapter-lead case-muted"><span data-zh="在初步对齐业务目标后，设计侧从原有剧本创作链路切入，通过体验走查识别潜在的体验断点。在走查过程中，我们形成了一个初步洞察：" data-en="After aligning on the business objective, we walked through the existing scriptwriting flow to identify friction. Our initial finding was that ">在初步对齐业务目标后，设计侧从原有剧本创作链路切入，通过体验走查识别潜在的体验断点。在走查过程中，我们形成了一个初步洞察：</span><strong data-zh="AI 降低了创作的启动门槛，却没有充分降低持续创作的门槛。" data-en="AI made it easier to begin a script, while refining it still took considerable effort.">AI 降低了创作的启动门槛，却没有充分降低持续创作的门槛。</strong></p>
+              <div class="research-evidence workflow-evidence" data-node-id="770:65947">
+                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="原有剧本创作工作流的剧本预览界面" loading="lazy" decoding="async" /></figure>
+                <div class="workflow-steps">
+                  <h3>Workflow</h3>
+                  <ol>
+                    <li><img src="./assets/dialog-agent-project/research/workflow-play.svg" width="24" height="24" alt="" /><span data-zh="输入创意" data-en="Enter an idea">输入创意</span></li>
+                    <li><img src="./assets/dialog-agent-project/research/workflow-preview.svg" width="24" height="24" alt="" /><span data-zh="等待生成" data-en="Wait for generation">等待生成</span></li>
+                    <li><img src="./assets/dialog-agent-project/research/workflow-preview.svg" width="24" height="24" alt="" /><span data-zh="剧本预览与调整" data-en="Preview and edit the script">剧本预览与调整</span></li>
+                  </ol>
                 </div>
-              </article>
+              </div>
+              <div class="research-cards friction-cards">
+                <article class="research-card">
+                  <header><p data-zh="01 生成前" data-en="01 Before generation">01 生成前</p><h3 data-zh="意图难表达" data-en="Hard to express intent">意图难表达</h3></header>
+                  <div class="friction-sample composer-sample" aria-hidden="true"><p>输入你想要的剧本内容...</p><div><span><img src="./assets/dialog-agent-project/research/library.svg" width="10" height="10" alt="" />风格库</span><span>9:16</span><span>10 集</span><span>国内剧本</span><b>立即生成</b></div></div>
+                  <p class="case-muted" data-zh="用户虽有初步创意，但缺乏对人物设定、剧情结构等剧本要素的认知，难以一次性充分表达创作需求。" data-en="Creators have an initial idea, but may lack the vocabulary for character development and plot structure, making it difficult to express their needs in one prompt.">用户虽有初步创意，但缺乏对人物设定、剧情结构等剧本要素的认知，难以一次性充分表达创作需求。</p>
+                </article>
+                <article class="research-card">
+                  <header><p data-zh="02 生成中" data-en="02 During generation">02 生成中</p><h3 data-zh="过程难干预" data-en="Hard to steer the process">过程难干预</h3></header>
+                  <div class="friction-sample generating-sample" aria-hidden="true"><span class="generation-orb"></span><strong>剧本生成中...</strong><span>正在根据用户创意生成剧本</span></div>
+                  <p class="case-muted" data-zh="生成过程仅提供基础等待反馈，用户无法参与创作决策，也难以及时发现和纠正方向偏差。" data-en="The waiting screen provides little feedback. Creators cannot take part in decisions or catch a story headed in the wrong direction early.">生成过程仅提供基础等待反馈，用户无法参与创作决策，也难以及时发现和纠正方向偏差。</p>
+                </article>
+                <article class="research-card">
+                  <header><p data-zh="03 生成后" data-en="03 After generation">03 生成后</p><h3 data-zh="结果难调整" data-en="Hard to revise the result">结果难调整</h3></header>
+                  <div class="friction-sample excerpt-sample" aria-hidden="true"><strong><img src="./assets/dialog-agent-project/research/excerpt-chevron.svg" width="10" height="10" alt="" />1．耸的异兽巢穴</strong><p>1-1 日 内 网吧大厅 【道具：智核胶囊（混在垃圾中）】<br />△ 昏暗的网吧，键盘敲击声嘈<img src="./assets/dialog-agent-project/research/excerpt-line.svg" width="1" height="19" alt="" /></p></div>
+                  <p class="case-muted" data-zh="用户仅能手动修改或重新生成，缺少基于已有剧本的 AI 协作调整能力，迭代成本较高。" data-en="Creators can edit manually or regenerate, but the AI cannot collaborate on edits to the existing script, making iteration costly.">用户仅能手动修改或重新生成，缺少基于已有剧本的 AI 协作调整能力，迭代成本较高。</p>
+                </article>
+              </div>
+            </section>
 
-              <article class="case-block" id="product-shift" data-progress>
-                <header class="block-heading"><h3 data-zh="从一句话打造爆款到让创作更自由可控" data-en="From one-line hits to free and controllable creation">从一句话打造爆款到让创作更自由可控</h3><p data-zh="小云雀从早期希望建立高质量短剧工作流，到现在希望让 AI 创作更加自由可控" data-en="Little Lark evolved from building a high-quality workflow to making AI creation freer and more controllable.">小云雀从早期希望建立高质量短剧工作流，到现在希望让 AI 创作更加自由可控</p></header>
-                <div class="direction-shift gap-36"><div class="direction direction-old"><strong data-zh="一句话打造爆款" data-en="Build a hit with one line">一句话打造爆款</strong><span>Build a hit with one line</span></div><span class="direction-arrow">▶</span><div class="direction direction-new"><strong data-zh="让创作更自由可控" data-en="Create freely, stay in control">让创作更自由可控</strong><span>Create freely Stay in control</span></div></div>
-                <p class="direction-note" data-zh="小云雀正在从不止帮助用户快速开始，更让用户能够表达意图、校正过程，并持续掌控最终产出" data-en="Little Lark now goes beyond helping users start quickly, enabling them to express intent, correct the process and control the final output.">小云雀正在从不止帮助用户快速开始，更让用户能够表达意图、校正过程，并持续掌控最终产出</p>
-              </article>
+            <section class="case-chapter" id="research" data-node-id="786:46404">
+              <h2>User Voice</h2>
+              <p class="chapter-lead case-muted"><span data-zh="那么，设计侧发现的体验问题是否也存在于用户的真实创作场景中？通过进一步分析产品侧已有的用户反馈，我们发现，" data-en="We reviewed existing product feedback to see whether creators encountered the same problems. ">那么，设计侧发现的体验问题是否也存在于用户的真实创作场景中？通过进一步分析产品侧已有的用户反馈，我们发现，</span><strong data-zh="用户对 AI 的期待并不局限于一次性的内容生成，而是更加关注创作过程中的共创性与可控性。" data-en="They wanted to collaborate with the AI throughout the process and retain control over the work.">用户对 AI 的期待并不局限于一次性的内容生成，而是更加关注创作过程中的共创性与可控性。</strong></p>
+              <div class="research-cards voice-cards" data-node-id="788:46437">
+                <figure class="research-card"><h3 data-zh="共创性" data-en="Collaboration">共创性</h3><blockquote><span data-zh="“用户也能通过一次次提示词的调整、生成，或对现有生成结果进行" data-en="“You can refine prompts and generate again, or ">“用户也能通过一次次提示词的调整、生成，或对现有生成结果进行</span><strong class="case-highlight" data-zh="「追加提示」" data-en="add a follow-up prompt">「追加提示」</strong><span data-zh="，来实现完整的剧情架构。”" data-en=" to a result to build out the whole plot.”">，来实现完整的剧情架构。”</span></blockquote><figcaption data-zh="* 摘录原始 PRD 用户反馈" data-en="* User feedback excerpted from the original PRD">* 摘录原始 PRD 用户反馈</figcaption></figure>
+                <figure class="research-card"><h3 data-zh="可控性" data-en="Control">可控性</h3><blockquote><span data-zh="“能通过一次次不断的「追问」和调整，" data-en="“Through follow-up questions and revisions, I can ">“能通过一次次不断的「追问」和调整，</span><strong class="case-highlight" data-zh="用 AI 精准地实现脑海中的构想" data-en="get the AI to realize exactly what I had in mind">用 AI 精准地实现脑海中的构想</strong><span data-zh="……同时每一个环节都可追溯。”" data-en=" … while keeping each step traceable.”">……同时每一个环节都可追溯。”</span></blockquote><figcaption data-zh="* 摘录原始 PRD 用户反馈" data-en="* User feedback excerpted from the original PRD">* 摘录原始 PRD 用户反馈</figcaption></figure>
+              </div>
+            </section>
 
-              <article class="case-block" id="adoption" data-progress>
-                <header class="block-heading"><h3 data-zh="剧本采用率27%" data-en="Script adoption rate: 27%">剧本采用率27%</h3><p data-zh="目前短剧 Agent 采用纯工作流模式，用户一次性提交需求后只能查看最终结果；2.0 增加了编辑能力，但仍依赖手动修改，效率较低" data-en="The current workflow only reveals the final result. Version 2.0 added editing, but manual revision still made the process inefficient.">目前短剧 Agent 采用纯工作流模式，用户一次性提交需求后只能查看最终结果；2.0 增加了编辑能力，但仍依赖手动修改，效率较低</p></header>
-                <div class="adoption-gallery gap-36"><figure class="is-problem"><img data-full-src="./assets/dialog-agent-project/hd/background-script-original.png" srcset="./assets/image-previews/0a58527628da-960.webp 960w, ./assets/image-previews/0a58527628da-2656.webp 2656w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 278px), 1162px" decoding="async" loading="lazy" src="./assets/image-previews/0a58527628da-2656.webp" width="2892" height="1800" alt="生成剧本界面" /><figcaption><strong data-zh="生成剧本" data-en="Generate Script">生成剧本</strong><span data-zh="剧本正文与分集大纲" data-en="Script body and episode outline">剧本正文与分集大纲</span><em data-zh="！ 用户手动修改，效率较低" data-en="! Manual revisions slow down creation">！ 用户手动修改，效率较低</em></figcaption></figure><figure><img data-full-src="./assets/dialog-agent-project/hd/background-assets-original.png" srcset="./assets/image-previews/b422ec7a95cd-960.webp 960w, ./assets/image-previews/b422ec7a95cd-2656.webp 2656w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 278px), 1162px" decoding="async" loading="lazy" src="./assets/image-previews/b422ec7a95cd-2656.webp" width="2880" height="1800" alt="资产库界面" /><figcaption><strong data-zh="资产库" data-en="Asset Library">资产库</strong><span data-zh="资产管理与自由画布" data-en="Asset management and free canvas">资产管理与自由画布</span></figcaption></figure><figure><img data-full-src="./assets/dialog-agent-project/hd/background-video-original.png" srcset="./assets/image-previews/f90b7ffb230b-960.webp 960w, ./assets/image-previews/f90b7ffb230b-2656.webp 2656w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1440px) calc(100vw - 278px), 1162px" decoding="async" loading="lazy" src="./assets/image-previews/f90b7ffb230b-2656.webp" width="2848" height="1788" alt="分集视频界面" /><figcaption><strong data-zh="分集视频" data-en="Episode Video">分集视频</strong><span data-zh="分集产出与精细化编辑" data-en="Episode output and detailed editing">分集产出与精细化编辑</span></figcaption></figure></div>
-              </article>
+            <section class="case-chapter" id="roles" data-node-id="777:34512">
+              <h2>User Analysis</h2>
+              <p class="chapter-lead case-muted"><span data-zh="在明确用户对于持续协作的需求后，我们进一步思考：" data-en="Once we understood the demand for ongoing collaboration, we asked: ">在明确用户对于持续协作的需求后，我们进一步思考：</span><strong data-zh="不同创作者所需要的 AI 协作方式是否一致？" data-en="Do different creators need the same kind of AI support? ">不同创作者所需要的 AI 协作方式是否一致？</strong><span data-zh="结合产品侧已有的三类核心用户画像，我们发现，" data-en="The product team’s three core personas showed that ">结合产品侧已有的三类核心用户画像，我们发现，</span><strong data-zh="不同创作者具有不同的创作基础与核心任务，对 AI 的引导程度、协作方式及内容控制也可能存在差异。" data-en="creators with different starting materials and tasks may need different levels of guidance, collaboration and control.">不同创作者具有不同的创作基础与核心任务，对 AI 的引导程度、协作方式及内容控制也可能存在差异。</strong></p>
+              <div class="research-cards persona-cards" data-node-id="782:46228">
+                <article class="research-card"><img src="./assets/dialog-agent-project/research/creator-novice.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /><h3 data-zh="新手创作者" data-en="New creator">新手创作者</h3><span class="persona-tag" data-zh="初步创意" data-en="Initial idea">初步创意</span><p class="case-muted" data-zh="用户缺乏编剧经验，核心是构建故事，需要 AI 引导补齐人物、剧情等创作要素。" data-en="With little writing experience, they need AI guidance on building a story and developing characters and plot.">用户缺乏编剧经验，核心是构建故事，需要 AI 引导补齐人物、剧情等创作要素。</p></article>
+                <article class="research-card"><img src="./assets/dialog-agent-project/research/creator-adaptation.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /><h3 data-zh="IP 改编承制方" data-en="Adaptation producer">IP 改编承制方</h3><span class="persona-tag" data-zh="已有小说" data-en="Existing novel">已有小说</span><p class="case-muted" data-zh="用户需要 AI 辅助分集改编故事，并在保留原著核心内容的基础上调整剧情节奏。" data-en="They need AI to help adapt a novel into episodes and adjust pacing while retaining the substance of the original.">用户需要 AI 辅助分集改编故事，并在保留原著核心内容的基础上调整剧情节奏。</p></article>
+                <article class="research-card"><img src="./assets/dialog-agent-project/research/creator-advanced.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /><h3 data-zh="资深创作者" data-en="Experienced creator">资深创作者</h3><span class="persona-tag" data-zh="剧本或大纲" data-en="Script or outline">剧本或大纲</span><p class="case-muted" data-zh="需要 AI 快速理解已有内容并完善内容，支持精准的局部调整与后续创作。" data-en="They need AI to understand existing material quickly and help with precise edits and continued writing.">需要 AI 快速理解已有内容并完善内容，支持精准的局部调整与后续创作。</p></article>
+              </div>
+            </section>
 
-              <article class="case-block" id="research" data-progress>
-                <header class="block-heading"><h3 data-zh="为了解用户在剧本阶段创作真实诉求，对不同的短剧制作用户进行调研" data-en="Researching real script-stage needs across creators">为了解用户在剧本阶段创作真实诉求，对不同的短剧制作用户进行调研</h3><p data-zh="在创作过程中用户需求不同，我们分别对不同的创作者进行了详细调研" data-en="Creator needs vary throughout the process, so we interviewed different creator types in depth.">在创作过程中用户需求不同，我们分别对不同的创作者进行了详细调研</p></header>
-                <div class="research-grid gap-48" data-native="interviews" data-node-id="234:59222"></div>
-              </article>
+            <section class="case-chapter" id="insight" data-node-id="788:46468">
+              <h2>Design Insight</h2>
+              <p class="chapter-lead case-muted"><span data-zh="综合体验走查与用户分析，本次设计在保留低门槛创作体验的基础上，" data-en="The walkthrough and user analysis pointed to a design opportunity that preserves an easy start: ">综合体验走查与用户分析，本次设计在保留低门槛创作体验的基础上，</span><strong data-zh="探索一种既能帮助用户逐步明确创作意图，又能灵活支持不同创作需求的 Agent 协作方式" data-en="an Agent that helps creators clarify their intent over time and supports different ways of working">探索一种既能帮助用户逐步明确创作意图，又能灵活支持不同创作需求的 Agent 协作方式</strong><span data-zh="，让用户能够持续参与和掌控剧本创作。" data-en=", so they can keep participating in and directing the script as it evolves.">，让用户能够持续参与和掌控剧本创作。</span></p>
+            </section>
 
-              <article class="case-block" id="roles" data-progress>
-                <header class="block-heading"><h3 data-zh="不同创作者，在不同任务中 AI 承担的角色不同" data-en="AI plays different roles for different creators and tasks">不同创作者，在不同任务中 AI 承担的角色不同</h3><p data-zh="在剧本生成阶段，单一的 AI 生成无法承接不同用户后续对于剧本创作与修改的需求" data-en="A single generation flow cannot support the different ways creators continue and revise a script.">在剧本生成阶段，单一的 AI 生成无法承接不同用户后续对于剧本创作与修改的需求</p></header>
-                <div class="role-matrix gap-82" data-native="roles" data-node-id="234:59325"></div>
-              </article>
-            </div>
-          </section>
+            <section class="case-chapter" id="competitive-analysis" data-node-id="788:46474">
+              <h2>Competitive Analysis</h2>
+              <p class="chapter-lead case-muted"><span data-zh="在前面的体验走查和用户分析中，我们明确了用户对于持续共创与创作可控性的需求。我们进一步探索现有 AI 产品如何实现人机协作。基于相似创作场景与交互任务，选取 " data-en="The walkthrough and user analysis highlighted the need for ongoing collaboration and control. To explore how existing AI products support similar creative tasks, we studied ">在前面的体验走查和用户分析中，我们明确了用户对于持续共创与创作可控性的需求。我们进一步探索现有 AI 产品如何实现人机协作。基于相似创作场景与交互任务，选取 </span><strong data-zh="TapNow、Claude 和 Cursor" data-en="TapNow, Claude and Cursor">TapNow、Claude 和 Cursor</strong><span data-zh=" 作为研究对象，围绕从初始创意到剧本持续完善的创作链路，重点分析意图引导、内容协作及迭代控制三个维度的交互机制。" data-en=" with a focus on intent guidance, content collaboration and iteration control from initial idea to ongoing script refinement."> 作为研究对象，围绕从初始创意到剧本持续完善的创作链路，重点分析意图引导、内容协作及迭代控制三个维度的交互机制。</span></p>
+              <p class="scenario-note">🔍 <span data-zh="统一的研究场景是：用户如何借助 AI，将初步创意转化为剧本，并持续完善创作内容。" data-en="Shared scenario: using AI to turn an early idea into a script and develop it further.">统一的研究场景是：用户如何借助 AI，将初步创意转化为剧本，并持续完善创作内容。</span></p>
+              <div class="competitor-grid" data-node-id="793:9008">
+                <figure><img src="./assets/dialog-agent-project/research/tapnow.webp" width="320" height="320" alt="" loading="lazy" decoding="async" /><figcaption><strong>TapNow</strong><span data-zh="视频创作" data-en="Video creation">视频创作</span></figcaption></figure>
+                <figure><img src="./assets/dialog-agent-project/research/claude.webp" width="320" height="320" alt="" loading="lazy" decoding="async" /><figcaption><strong>Claude</strong><span data-zh="长文本协作" data-en="Long-form collaboration">长文本协作</span></figcaption></figure>
+                <figure><img src="./assets/dialog-agent-project/research/cursor.webp" width="320" height="320" alt="" loading="lazy" decoding="async" /><figcaption><strong>Cursor</strong><span data-zh="结构化编辑" data-en="Structured editing">结构化编辑</span></figcaption></figure>
+              </div>
+              <ol class="research-chips competitor-steps">
+                <li data-zh="输入创意" data-en="Enter an idea">输入创意</li><li data-zh="明确方向" data-en="Clarify direction">明确方向</li><li data-zh="生成内容" data-en="Generate content">生成内容</li><li data-zh="完善修改" data-en="Refine the draft">完善修改</li>
+              </ol>
+            </section>
 
-          <section class="case-section thinking-section" id="thinking" data-progress>
-            <h2>Design Thinking</h2>
-            <article class="case-block"><header class="block-heading"><h3 data-zh="让 AI 服务于创作者，而不是让创作者适应 AI" data-en="Make AI serve creators, not make creators adapt to AI">让 AI 服务于创作者，而不是让创作者适应 AI</h3><p data-zh="根据用户的创作经验与任务阶段切换协作方式：为新手提供引导式共创，为专业创作者提供可控式辅助" data-en="Switch collaboration styles by experience and stage: guided co-creation for beginners, controllable assistance for professionals.">根据用户的创作经验与任务阶段切换协作方式：为新手提供引导式共创，为专业创作者提供可控式辅助</p></header><div class="thinking-diagram gap-48" data-native="thinking" data-node-id="234:59362"></div></article>
-          </section>
+            <section class="case-chapter" id="findings" data-node-id="797:9067">
+              <h2>Research Findings</h2>
+              <p class="chapter-lead" data-zh="通过对不同产品的场景化体验与交互机制分析，结合小云雀的产品定位及现有体验问题，我们进一步提炼出三个具有业务参考价值的研究发现。" data-en="We tested comparable tasks across products and identified three patterns relevant to Little Lark’s positioning and current experience.">通过对不同产品的场景化体验与交互机制分析，结合小云雀的产品定位及现有体验问题，我们进一步提炼出三个具有业务参考价值的研究发现。</p>
+              <ul class="research-chips findings-chips" data-node-id="797:9076">
+                <li data-zh="多步问答" data-en="Multi-step questions">多步问答</li><li data-zh="跳过机制" data-en="Skip options">跳过机制</li><li data-zh="自由输入" data-en="Free-form input">自由输入</li><li data-zh="阶段性提案" data-en="Staged proposals">阶段性提案</li><li data-zh="任务耗时反馈" data-en="Time estimates">任务耗时反馈</li>
+                <li data-zh="独立创作空间" data-en="Dedicated workspace">独立创作空间</li><li data-zh="正文评论" data-en="Inline comments">正文评论</li><li data-zh="上下文定位" data-en="Locate the context">上下文定位</li><li data-zh="关联剧情分析" data-en="Analyze linked plot points">关联剧情分析</li><li data-zh="修改摘要" data-en="Edit summaries">修改摘要</li>
+                <li data-zh="Diff 差异对比" data-en="Diff comparisons">Diff 差异对比</li><li data-zh="未修改内容折叠" data-en="Collapse unchanged content">未修改内容折叠</li><li data-zh="局部内容输出" data-en="Scoped output">局部内容输出</li><li data-zh="意图汇总" data-en="Intent summary">意图汇总</li>
+              </ul>
+            </section>
 
-          <section class="case-section solution-section" id="solution" data-progress>
+            <section class="case-chapter" id="finding-intent" data-node-id="799:13983">
+              <h2>Research Findings One</h2>
+              <p class="chapter-lead" data-zh="意图引导：通过结构化引导，帮助用户逐步明确创作意图" data-en="Intent guidance: use structured prompts to help creators clarify their intent over time">意图引导：通过结构化引导，帮助用户逐步明确创作意图</p>
+              <div class="research-evidence finding-evidence">
+                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="小云雀剧本工作台" loading="lazy" decoding="async" /></figure>
+                <div class="finding-notes">
+                  <article><h3>🔎 <span data-zh="对比分析" data-en="Comparison">对比分析</span></h3><p data-zh="对模糊的创作意图，AI 产品通过结构化选项将开放式表达转化为具体的创作决策，降低用户的认知与表达成本。其中，Claude 倾向于在生成前补齐关键信息，而 TapNow 则基于阶段性创作成果，引导用户逐步明确创作方向。" data-en="Structured options turn an open-ended idea into concrete choices. Claude gathers essential information before generating, while TapNow uses intermediate outputs to help users clarify their direction as they work.">对模糊的创作意图，AI 产品通过结构化选项将开放式表达转化为具体的创作决策，降低用户的认知与表达成本。其中，Claude 倾向于在生成前补齐关键信息，而 TapNow 则基于阶段性创作成果，引导用户逐步明确创作方向。</p></article>
+                  <article><h3>🔔 <span data-zh="设计启发" data-en="Design implication">设计启发</span></h3><p><span data-zh="结合小云雀低门槛的产品定位，保留" data-en="Keep the ">结合小云雀低门槛的产品定位，保留</span><strong data-zh="一句话发起创作的体验" data-en="one-sentence starting point">一句话发起创作的体验</strong><span data-zh="，将非必要的意图澄清融入具体创作场景，通过" data-en=". Clarify optional details at the relevant writing moments and ">，将非必要的意图澄清融入具体创作场景，通过</span><strong data-zh="选项化引导" data-en="offer choices">选项化引导</strong><span data-zh="帮助用户逐步完善创作想法。" data-en=" that help users develop their ideas.">帮助用户逐步完善创作想法。</span></p></article>
+                </div>
+              </div>
+            </section>
+
+            <section class="case-chapter" id="finding-collaboration" data-node-id="799:13989">
+              <h2>Research Findings Two</h2>
+              <p class="chapter-lead" data-zh="内容协作：建立对话与创作内容之间的上下文关联" data-en="Content collaboration: connect conversations to the relevant creative material">内容协作：建立对话与创作内容之间的上下文关联</p>
+              <div class="research-evidence finding-evidence">
+                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="小云雀剧本工作台" loading="lazy" decoding="async" /></figure>
+                <div class="finding-notes">
+                  <article><h3>🔎 <span data-zh="对比分析" data-en="Comparison">对比分析</span></h3><p data-zh="面对持续性的内容创作任务，TapNow 与 Claude 均采用对话与独立创作空间相结合的方式，将沟通过程与创作成果分离。同时，Claude 通过正文评论建立讨论与具体内容之间的关联，降低用户描述和定位创作对象的成本。" data-en="TapNow and Claude pair a conversation with a dedicated workspace. Claude also links discussions to specific passages through inline comments, making the material easier to describe and locate.">面对持续性的内容创作任务，TapNow 与 Claude 均采用对话与独立创作空间相结合的方式，将沟通过程与创作成果分离。同时，Claude 通过正文评论建立讨论与具体内容之间的关联，降低用户描述和定位创作对象的成本。</p></article>
+                  <article><h3>🔔 <span data-zh="设计启发" data-en="Design implication">设计启发</span></h3><p data-zh="在保留原有结构化剧本工作流的基础上，引入独立的 AI 对话协作空间，并建立对话与剧本正文之间的上下文关联，支持用户围绕具体人物、场景及剧情持续展开创作。" data-en="Add a dedicated AI conversation space to the structured script workflow and link it to the script so creators can continue working on particular characters, scenes and plot points.">在保留原有结构化剧本工作流的基础上，引入独立的 AI 对话协作空间，并建立对话与剧本正文之间的上下文关联，支持用户围绕具体人物、场景及剧情持续展开创作。</p></article>
+                </div>
+              </div>
+            </section>
+
+            <section class="case-chapter" id="finding-iteration" data-node-id="799:14039">
+              <h2>Research Findings Three</h2>
+              <p class="chapter-lead" data-zh="迭代控制：通过分层反馈，让 AI 的修改行为可感知、可判断、可控制" data-en="Iteration control: layer feedback so creators can see, assess and control AI edits">迭代控制：通过分层反馈，让 AI 的修改行为可感知、可判断、可控制</p>
+              <div class="research-evidence finding-evidence">
+                <figure class="case-workspace"><img src="./assets/dialog-agent-project/research/script-workspace.webp" width="2880" height="1800" alt="小云雀剧本工作台" loading="lazy" decoding="async" /></figure>
+                <div class="finding-notes">
+                  <article><h3>🔎 <span data-zh="对比分析" data-en="Comparison">对比分析</span></h3><p data-zh="在内容迭代过程中，Claude 通过修改摘要反馈整体调整方向，而 Cursor 进一步通过关联内容分析与差异对比，帮助用户理解修改范围及具体变化。相比单纯的结果输出，分层反馈能够降低用户重复阅读与检查内容的成本。" data-en="Claude summarizes the overall direction of changes. Cursor also shows related content and a diff, helping users identify what changed and limiting the amount they need to reread.">在内容迭代过程中，Claude 通过修改摘要反馈整体调整方向，而 Cursor 进一步通过关联内容分析与差异对比，帮助用户理解修改范围及具体变化。相比单纯的结果输出，分层反馈能够降低用户重复阅读与检查内容的成本。</p></article>
+                  <article><h3>🔔 <span data-zh="设计启发" data-en="Design implication">设计启发</span></h3><p data-zh="结合剧本内容具有较强上下文关联的特点，建立覆盖修改范围、过程状态与结果差异的反馈机制，并根据修改影响程度提供灵活的结果控制能力，在保障迭代效率的同时保留用户的创作决策权。" data-en="Show the scope, progress and final differences of script edits. Give creators ways to review and control changes according to their impact.">结合剧本内容具有较强上下文关联的特点，建立覆盖修改范围、过程状态与结果差异的反馈机制，并根据修改影响程度提供灵活的结果控制能力，在保障迭代效率的同时保留用户的创作决策权。</p></article>
+                </div>
+              </div>
+            </section>
+
+            <section class="case-chapter" id="thinking" data-node-id="799:14074">
+              <h2>Design Strategy</h2>
+              <p class="chapter-lead case-muted"><span data-zh="综合前期的体验诊断、用户分析及竞品调研，结合小云雀低门槛、结构化的创作特点，本次体验升级重新思考" data-en="The experience review, user analysis and competitive research informed a redesign of ">综合前期的体验诊断、用户分析及竞品调研，结合小云雀低门槛、结构化的创作特点，本次体验升级重新思考</span><strong data-zh="人与 AI 在剧本创作中的协作关系" data-en="how people collaborate with AI in scriptwriting">人与 AI 在剧本创作中的协作关系</strong><span data-zh="。因此，我们从交互框架、意图引导与迭代控制三个层面出发，建立灵活、可控的持续共创体验。" data-en=". The interaction framework, intent guidance and iteration controls support ongoing collaboration in Little Lark’s accessible, structured workflow.">。因此，我们从交互框架、意图引导与迭代控制三个层面出发，建立灵活、可控的持续共创体验。</span></p>
+            </section>
+          </div>
+
+          <section class="case-section solution-section" id="solution">
             <h2>Solution</h2>
             <div class="case-stack gap-140">
-              <article class="case-block" id="exploration" data-progress><header class="block-heading"><h3 data-zh="灵感探索，把用户每一次模糊表达变成可创作方向" data-en="Turn every vague idea into a creative direction">灵感探索，把用户每一次模糊表达变成可创作方向</h3><p data-zh="对没有完整想法的用户，降低启动成本，而不是增加提问负担" data-en="Lower the starting cost for users without complete ideas instead of adding more questions.">对没有完整想法的用户，降低启动成本，而不是增加提问负担</p></header><div class="solution-exploration gap-32" data-native="exploration" data-node-id="234:59400"></div></article>
-              <article class="case-block" id="understanding" data-progress><header class="block-heading"><h3 data-zh="通过信息回显与结构化梳理，准确理解用户意图" data-en="Understand intent through structured reflection">通过信息回显与结构化梳理，准确理解用户意图</h3><p data-zh="通过回显用户输入并梳理人物、冲突与剧情等关键信息，帮助用户确认 AI 的理解，减少后续生成偏差" data-en="Reflect and structure characters, conflicts and plot so users can verify the AI's understanding before generation.">通过回显用户输入并梳理人物、冲突与剧情等关键信息，帮助用户确认 AI 的理解，减少后续生成偏差</p></header><div class="solution-understanding gap-32" data-native="understanding" data-node-id="234:59530"></div></article>
-              <article class="case-block" id="confirmation" data-progress><header class="block-heading"><h3 data-zh="以参考剧本为锚，建立渐进式确认机制" data-en="Build progressive confirmation around a reference script">以参考剧本为锚，建立渐进式确认机制</h3><p data-zh="根据生成与修改的影响程度逐级增强确认，从轻量提醒、显式确认到最终定稿，持续对齐 AI 与用户的创作意图" data-en="Increase confirmation by impact—from lightweight prompts to explicit approval and finalization—to keep AI aligned with creator intent.">根据生成与修改的影响程度逐级增强确认，从轻量提醒、显式确认到最终定稿，持续对齐 AI 与用户的创作意图</p></header><div class="solution-confirmation gap-32" data-native="confirmation" data-node-id="234:59648"></div></article>
-              <article class="case-block" id="editing" data-progress><header class="block-heading"><h3 data-zh="编辑体验：让用户知道“我改的东西影响了什么”" data-en="Editing: show what each change affects">编辑体验：让用户知道“我改的东西影响了什么”</h3><p data-zh="从整篇重生成，转向有影响范围的定向修改，让用户感知我何处进行了修改" data-en="Move from full regeneration to scoped edits so users can see exactly what changed.">从整篇重生成，转向有影响范围的定向修改，让用户感知我何处进行了修改</p></header><div class="editing-stack gap-36" data-native="editing" data-node-id="234:59748"></div></article>
-              <article class="case-block" id="loading" data-progress><header class="block-heading"><h3 data-zh="加载体验：让用户减少等待焦虑" data-en="Loading: reduce waiting anxiety">加载体验：让用户减少等待焦虑</h3><p data-zh="在整个生成过程中，我们希望给用户更明确的反馈" data-en="Give users clearer feedback throughout the generation process.">在整个生成过程中，我们希望给用户更明确的反馈</p></header><div class="solution-loading gap-32" data-native="loading" data-node-id="234:60325"></div></article>
-              <article class="case-block" id="history" data-progress><header class="block-heading"><h3 data-zh="历史记录：让用户可以随时回溯" data-en="History: let users return to any version">历史记录：让用户可以随时回溯</h3><p data-zh="在基础生成能力上，为增加用户对整体剧本的可控性，我们增加了历史记录，用户可以随时回溯" data-en="Version history adds control to the generation flow and lets users return to any previous script state.">在基础生成能力上，为增加用户对整体剧本的可控性，我们增加了历史记录，用户可以随时回溯</p></header><div class="solution-history gap-32" data-native="history" data-node-id="234:60522"></div></article>
+              <article class="case-block" id="exploration"><header class="block-heading"><h3 data-zh="灵感探索，把用户每一次模糊表达变成可创作方向" data-en="Turn every vague idea into a creative direction">灵感探索，把用户每一次模糊表达变成可创作方向</h3><p data-zh="对没有完整想法的用户，降低启动成本，而不是增加提问负担" data-en="Lower the starting cost for users without complete ideas instead of adding more questions.">对没有完整想法的用户，降低启动成本，而不是增加提问负担</p></header><div class="solution-exploration gap-32" data-native="exploration" data-node-id="234:59400"></div></article>
+              <article class="case-block" id="understanding"><header class="block-heading"><h3 data-zh="通过信息回显与结构化梳理，准确理解用户意图" data-en="Understand intent through structured reflection">通过信息回显与结构化梳理，准确理解用户意图</h3><p data-zh="通过回显用户输入并梳理人物、冲突与剧情等关键信息，帮助用户确认 AI 的理解，减少后续生成偏差" data-en="Reflect and structure characters, conflicts and plot so users can verify the AI's understanding before generation.">通过回显用户输入并梳理人物、冲突与剧情等关键信息，帮助用户确认 AI 的理解，减少后续生成偏差</p></header><div class="solution-understanding gap-32" data-native="understanding" data-node-id="234:59530"></div></article>
+              <article class="case-block" id="confirmation"><header class="block-heading"><h3 data-zh="以参考剧本为锚，建立渐进式确认机制" data-en="Build progressive confirmation around a reference script">以参考剧本为锚，建立渐进式确认机制</h3><p data-zh="根据生成与修改的影响程度逐级增强确认，从轻量提醒、显式确认到最终定稿，持续对齐 AI 与用户的创作意图" data-en="Increase confirmation by impact—from lightweight prompts to explicit approval and finalization—to keep AI aligned with creator intent.">根据生成与修改的影响程度逐级增强确认，从轻量提醒、显式确认到最终定稿，持续对齐 AI 与用户的创作意图</p></header><div class="solution-confirmation gap-32" data-native="confirmation" data-node-id="234:59648"></div></article>
+              <article class="case-block" id="editing"><header class="block-heading"><h3 data-zh="编辑体验：让用户知道“我改的东西影响了什么”" data-en="Editing: show what each change affects">编辑体验：让用户知道“我改的东西影响了什么”</h3><p data-zh="从整篇重生成，转向有影响范围的定向修改，让用户感知我何处进行了修改" data-en="Move from full regeneration to scoped edits so users can see exactly what changed.">从整篇重生成，转向有影响范围的定向修改，让用户感知我何处进行了修改</p></header><div class="editing-stack gap-36" data-native="editing" data-node-id="234:59748"></div></article>
+              <article class="case-block" id="loading"><header class="block-heading"><h3 data-zh="加载体验：让用户减少等待焦虑" data-en="Loading: reduce waiting anxiety">加载体验：让用户减少等待焦虑</h3><p data-zh="在整个生成过程中，我们希望给用户更明确的反馈" data-en="Give users clearer feedback throughout the generation process.">在整个生成过程中，我们希望给用户更明确的反馈</p></header><div class="solution-loading gap-32" data-native="loading" data-node-id="234:60325"></div></article>
+              <article class="case-block" id="history"><header class="block-heading"><h3 data-zh="历史记录：让用户可以随时回溯" data-en="History: let users return to any version">历史记录：让用户可以随时回溯</h3><p data-zh="在基础生成能力上，为增加用户对整体剧本的可控性，我们增加了历史记录，用户可以随时回溯" data-en="Version history adds control to the generation flow and lets users return to any previous script state.">在基础生成能力上，为增加用户对整体剧本的可控性，我们增加了历史记录，用户可以随时回溯</p></header><div class="solution-history gap-32" data-native="history" data-node-id="234:60522"></div></article>
             </div>
           </section>
 
-          <section class="case-section result-section" id="result" data-progress>
+          <section class="case-section result-section" id="result">
             <h2>Result</h2>
             <header class="block-heading"><h3 data-zh="AI 对话Agent上线后取得显著效果" data-en="The AI Dialogue Agent delivered significant results">AI 对话Agent上线后取得显著效果</h3><p data-zh="在完成设计上线之后，我们查看了具体的线上数据" data-en="After launch, we reviewed the production data.">在完成设计上线之后，我们查看了具体的线上数据</p></header>
             <div class="result-grid"><article><div class="metric"><span class="metric-arrow">▲</span><strong>41%</strong></div><p data-zh="实验组剧本采纳率达到 38%\n对照组剧本采纳率为 27%" data-en="Experimental script adoption reached 38%\nControl group adoption was 27%">实验组剧本采纳率达到 38%<br />对照组剧本采纳率为 27%</p></article><article><div class="metric"><span class="metric-arrow">▲</span><strong>1.6 vs 1.0</strong></div><p data-zh="在海外剧本效果横评中，产品生成的剧本在主观质量和实际可用性方面均优于竞品" data-en="In overseas script evaluations, generated scripts outperformed competitors in both perceived quality and practical usability.">在海外剧本效果横评中，产品生成的剧本在主观质量和实际可用性方面均优于竞品</p></article></div>
